@@ -4,15 +4,15 @@ import { getAuth, GoogleAuthProvider } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 import { getAnalytics } from "firebase/analytics";
 
-// Your web app's Firebase configuration
+// Reads credentials securely from the environment
 const firebaseConfig = {
-  apiKey: "AIzaSyC4ygX6rekklZCGT6tbAs5O0i8lcepvQ4A",
-  authDomain: "bt-ee-exercise-portal.firebaseapp.com",
-  projectId: "bt-ee-exercise-portal",
-  storageBucket: "bt-ee-exercise-portal.firebasestorage.app",
-  messagingSenderId: "733045178696",
-  appId: "1:733045178696:web:7dce53c80e04401054b37d",
-  measurementId: "G-BTJ09Z90B7"
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+  measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID
 };
 
 // Initialize Firebase
